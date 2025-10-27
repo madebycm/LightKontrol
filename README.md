@@ -28,7 +28,7 @@ python3 -m pip install --user hidapi
 ## Usage
 
 ```bash
-python3 kk_light_toggle.py
+python3 lightkontrol.py
 ```
 
 You will see an interactive prompt with known palette examples such as `25 -> 0x19 : green` and `50 -> 0x32 : purple`. Type any decimal or `0x`-prefixed hexadecimal value between 0 and 255, press Enter, and the light guide updates immediately. Press `d` (or `done`) when you are finished experimenting.
@@ -36,8 +36,8 @@ You will see an interactive prompt with known palette examples such as `25 -> 0x
 Need a quick one-liner? Specify a value up front:
 
 ```bash
-python3 kk_light_toggle.py --color 0
-python3 kk_light_toggle.py --color 0x19
+python3 lightkontrol.py --color 0
+python3 lightkontrol.py --color 0x19
 ```
 
 The first example turns the LEDs off; the second switches them to a bright green confirmed on an S49 MK2.
